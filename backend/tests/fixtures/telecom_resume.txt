@@ -1,0 +1,19 @@
+Test Candidate
+test.candidate@example.org
+
+SUMMARY
+Developer working on 5G NR Layer 2 protocol stack in C and C++.
+
+SKILLS
+Languages: C, C++, Python
+Telecom: 5G NR, PDCP, RLC, MAC, 3GPP
+Tools: GDB, Wireshark, Git, Linux
+
+EXPERIENCE
+Software Engineer | Capgemini | Jun 2023 - Present
+- Implemented PDCP layer features for a 5G gNB stack in C following 3GPP specifications
+- Debugged multithreading issues using GDB and analysed Wireshark logs
+- Optimised RLC buffer handling on Linux
+
+EDUCATION
+B.Tech in Electronics, Example University, 2023

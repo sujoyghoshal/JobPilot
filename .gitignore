@@ -1,0 +1,24 @@
+.env
+secrets/
+data/
+!data/.gitkeep
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+.DS_Store
+
+# Personal job-search data (HR names/emails, your contact details) - never upload
+Hr.json
+Hr.txt
+Custom_Mail.txt
+*.db
+*.db-wal
+*.db-shm
+.env.*
+!.env.example
+*.pem
+*token*.json
+client_secret*.json

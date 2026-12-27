@@ -1,0 +1,25 @@
+Test Candidate
+test.candidate@example.org | +91 98765 43210 | linkedin.com/in/test-candidate
+
+PROFESSIONAL SUMMARY
+Software engineer building backend services with Java and Spring Boot.
+
+TECHNICAL SKILLS
+Languages: Java, SQL, Python
+Frameworks: Spring Boot, Hibernate, JPA
+Tools: Git, Docker, Maven, Jenkins
+Databases: MySQL, PostgreSQL
+
+EXPERIENCE
+Associate Software Engineer | Capgemini | Jun 2023 - Present
+- Developed REST APIs using Spring Boot and Hibernate for a banking client
+- Wrote JUnit and Mockito unit tests improving coverage of payment modules
+- Containerised services with Docker and deployed through Jenkins CI/CD pipelines
+- Worked in an Agile Scrum team of eight engineers
+
+PROJECTS
+Order Service (Java, Spring Boot, MySQL)
+- Built a microservices based order management system with REST APIs
+
+EDUCATION
+B.Tech in Computer Science, Example University, 2023
